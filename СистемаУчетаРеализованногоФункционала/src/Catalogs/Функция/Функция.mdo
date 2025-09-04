@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a84c4731-caa3-4570-85bc-8b949fdc4e8b">
+  <producedTypes>
+    <objectType typeId="8e5611a5-bd05-4917-9c6f-4272b65929cd" valueTypeId="fbf8d25c-c607-40bd-9ef4-76894221ccd8"/>
+    <refType typeId="5c0df8a8-9ae1-43df-85aa-a23d4aac2e98" valueTypeId="cbd04803-80ce-4ad6-b70f-02d3dca1a659"/>
+    <selectionType typeId="fe7f66e6-7e76-4db3-a352-c6af4b7a1a72" valueTypeId="dd067327-ef46-4459-b66a-f0bd4b2f5c0c"/>
+    <listType typeId="6ebd2370-56d8-4ad5-8876-3acbd26ab4bf" valueTypeId="a8886ddf-c2c4-4b0e-acac-0b8136800a49"/>
+    <managerType typeId="9a9ac12b-f5d0-41a2-b5dc-2e22f1b991f8" valueTypeId="301fd06a-29ac-40cd-b168-63804b10f06a"/>
+  </producedTypes>
+  <name>Функция</name>
+  <synonym>
+    <key>ru</key>
+    <value>Функция</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Функция.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Функция.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="ee5dd48b-1a34-41b6-b302-607cb0553f57">
+    <name>Описание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
